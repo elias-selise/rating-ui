@@ -57,3 +57,24 @@ button {
 .minus {
     background: #ff000a;
 }
+
+.container{
+  text-align: left;
+  padding: 40px 30px;
+  border: 1px solid #ddd;
+  width: 400px;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.red-btn{
+    width: fit-content;
+    padding: 3px;
+    color: #ff000a;
+    margin-left: 5px;
+}
+
+.todo-list{
+    align-content: space-between;
+
+}
